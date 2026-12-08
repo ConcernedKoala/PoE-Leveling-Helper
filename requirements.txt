@@ -1,0 +1,8 @@
+# requirements.txt
+PyQt6
+pynput
+mss
+numpy
+opencv-python-headless
+rapidocr_onnxruntime
+pyttsx3

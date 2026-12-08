@@ -1,0 +1,786 @@
+{
+  "build_name": "Fubgun 1.0 Sorceress Chronomancer Leveling",
+  "vendor_regex": "\"staff|wand|spell|cast|mov\"",
+  "zone_triggers": {
+    "The Riverbank": {
+      "act": 1,
+      "hud_notes": [
+        "Boss: The Bloated Miller (Story)",
+        "Pick up EVERY magic Staff",
+        "Transmute + Augment Staves for Spell Damage",
+        "Highest Spell Damage Staff wins"
+      ],
+      "tts": "Entered The Riverbank. Defeat The Bloated Miller, pick up every staff, and craft for spell damage."
+    },
+    "Clearfell": {
+      "act": 1,
+      "hud_notes": [
+        "Boss: Beira of the Rotten Pack (+10% Cold Resistance)",
+        "League Mechanic: Orb of Transmutation",
+        "Main Clear: Contagion + Essence Drain"
+      ],
+      "tts": "Entered Clearfell. Kill Beira for ten percent cold resistance, clear the league mechanic for a Transmutation Orb, and use Contagion plus Essence Drain."
+    },
+    "Mud Burrow": {
+      "act": 1,
+      "hud_notes": [
+        "Boss: The Devourer (Uncut Skill Gem Reward)",
+        "League Mechanic: Orb of Augmentation",
+        "Boss Setup: Frost Bomb + Volcano"
+      ],
+      "tts": "Entered Mud Burrow. Defeat The Devourer for a skill gem, grab the Augmentation Orb from the league mechanic, and use Frost Bomb with Volcano."
+    },
+    "The Grelwood": {
+      "act": 1,
+      "hud_notes": [
+        "Quest: Find the Tree of Souls (Runic Stakes)",
+        "League Mechanic: Orb of Transmutation",
+        "Spell Levels > Spell Damage | MS Boots mandatory"
+      ],
+      "tts": "Entered The Grelwood. Find the Tree of Souls, grab the Transmutation Orb, and prioritize spell levels and movement speed boots."
+    },
+    "The Red Vale": {
+      "act": 1,
+      "hud_notes": [
+        "Boss: The Rust King (Story)",
+        "League Mechanic: Uncut Skill Gem (Level 2)",
+        "Search for +Level Staff upgrades | Continue ED + Contagion"
+      ],
+      "tts": "Entered The Red Vale. Defeat The Rust King, get a level two uncut skill gem from the mechanic, and upgrade your staff."
+    },
+    "The Grim Tangle": {
+      "act": 1,
+      "hud_notes": [
+        "Boss: The Rotten Druid (Story)",
+        "League Mechanic: Uncut Skill Gem (Level 3)",
+        "Path to Cemetery of the Eternals"
+      ],
+      "tts": "Entered The Grim Tangle. Defeat The Rotten Druid and grab a level three uncut skill gem from the league mechanic."
+    },
+    "Cemetery of the Eternals": {
+      "act": 1,
+      "hud_notes": [
+        "Quest: Enter both Tombs for Keys, then kill Lachlann of Endless Lament",
+        "League Mechanic: Regal Orb (Save for Lv 16/28 weapon)"
+      ],
+      "tts": "Entered Cemetery of the Eternals. Clear both tombs, defeat Lachlann of Endless Lament, and save the Regal Orb from the league mechanic."
+    },
+    "Tomb of the Consort": {
+      "act": 1,
+      "hud_notes": [
+        "Boss: Asinia, the Praetor's Consort (Story Key)",
+        "League Mechanic: Amulet"
+      ],
+      "tts": "Entered Tomb of the Consort. Defeat Asinia for the key and grab the amulet from the league mechanic."
+    },
+    "Mausoleum of the Praetor": {
+      "act": 1,
+      "hud_notes": [
+        "Boss: Draven, the Eternal Praetor (Story Key)",
+        "League Mechanic: Lesser Rune",
+        "Return to Lachlann after both tombs"
+      ],
+      "tts": "Entered Mausoleum of the Praetor. Defeat Draven, grab the lesser rune, and return to Lachlann."
+    },
+    "Hunting Grounds": {
+      "act": 1,
+      "hud_notes": [
+        "Boss: The Crowbell (+2 Passive & +2 Weapon Set Points)",
+        "League Mechanic: Exalted Orb (Save for Lv 16/28 weapon)"
+      ],
+      "tts": "Entered Hunting Grounds. Kill Crowbell for two passive points and save the Exalted Orb from the mechanic."
+    },
+    "Freythorn": {
+      "act": 1,
+      "hud_notes": [
+        "Boss: The King in the Mists (+30 Spirit)",
+        "League Mechanic: Uncut Support Gem"
+      ],
+      "tts": "Entered Freythorn. Defeat the King in the Mists for thirty spirit and claim an uncut support gem."
+    },
+    "Ogham Farmlands": {
+      "act": 1,
+      "hud_notes": [
+        "Quest: Una's Lute (+2 Passive & +2 Weapon Set Points)",
+        "League Mechanic: Uncut Skill Gem (Level 4)"
+      ],
+      "tts": "Entered Ogham Farmlands. Complete Una's Lute for two passive points and grab a level four skill gem."
+    },
+    "Ogham Village": {
+      "act": 1,
+      "hud_notes": [
+        "Boss: The Executioner (Story)",
+        "Quest: Renly's Smithing Tools (Unlock Salvage Bench)",
+        "League Mechanic: Artificer's Orb"
+      ],
+      "tts": "Entered Ogham Village. Defeat The Executioner, find Renly's tools for the salvage bench, and get an Artificer's Orb."
+    },
+    "The Manor Ramparts": {
+      "act": 1,
+      "hud_notes": [
+        "League Mechanic: Uncut Skill Gem (Level 5)",
+        "Push straight to Ogham Manor"
+      ],
+      "tts": "Entered The Manor Ramparts. Grab the level five uncut skill gem from the league mechanic and push to Ogham Manor."
+    },
+    "Ogham Manor": {
+      "act": 1,
+      "hud_notes": [
+        "Boss: Candlemass, the Living Rite (+20 Maximum Life)",
+        "Boss: Count Geonor (Act 1 Final Boss)",
+        "League Mechanic: Orb of Alchemy"
+      ],
+      "tts": "Entered Ogham Manor. Defeat Candlemass for twenty life, grab the Orb of Alchemy, and kill Count Geonor to finish Act One."
+    },
+    "Vastiri Outskirts": {
+      "act": 2,
+      "hud_notes": [
+        "Boss: Rathbreaker (Story)",
+        "League Mechanic: Exalted Orb",
+        "Continue Ember Fusillade progression & Staff upgrades"
+      ],
+      "tts": "Entered Vastiri Outskirts. Defeat Rathbreaker, claim the Exalted Orb, and continue Ember Fusillade progression."
+    },
+    "Mawdun Quarry": {
+      "act": 2,
+      "hud_notes": [
+        "League Mechanic: Uncut Spirit Gem (Level 5)",
+        "Head toward Mawdun Mine"
+      ],
+      "tts": "Entered Mawdun Quarry. Complete the league mechanic for a level five uncut spirit gem."
+    },
+    "Mawdun Mine": {
+      "act": 2,
+      "hud_notes": [
+        "Boss: Rudja, the Dread Engineer (Story)",
+        "League Mechanic: Uncut Support Gem (Level 2)"
+      ],
+      "tts": "Entered Mawdun Mine. Defeat Rudja and grab a level two uncut support gem from the league mechanic."
+    },
+    "Traitor's Passage": {
+      "act": 2,
+      "hud_notes": [
+        "Boss: Balbala, the Traitor (Unlocks Trial of the Sekhemas)",
+        "League Mechanic: Artificer's Orb"
+      ],
+      "tts": "Entered Traitor's Passage. Defeat Balbala for your Trial Barya and grab the Artificer's Orb."
+    },
+    "Trial of the Sekhemas": {
+      "act": 2,
+      "hud_notes": [
+        "Boss: Rattlecage, the Earthbreaker (First Ascendancy)",
+        "+2 Ascendancy Points -> Take Quicksand Hourglass"
+      ],
+      "tts": "Complete the Trial of the Sekhemas and take Quicksand Hourglass."
+    },
+    "The Halani Gates": {
+      "act": 2,
+      "hud_notes": [
+        "Boss: Jamanra, the Risen King (Story Gate)",
+        "League Mechanic: Exalted Orb",
+        "Maintain Ember Fusillade setup"
+      ],
+      "tts": "Entered The Halani Gates. Confront Jamanra and claim the Exalted Orb from the league mechanic."
+    },
+    "Keth": {
+      "act": 2,
+      "hud_notes": [
+        "Boss: Kabala, Constrictor Queen (+2 Passive & +2 Weapon Set Points)",
+        "League Mechanic: Gemcutter's Prism"
+      ],
+      "tts": "Entered Keth. Kill Kabala for two passive points and grab the Gemcutter's Prism."
+    },
+    "The Lost City": {
+      "act": 2,
+      "hud_notes": [
+        "League Mechanic: Orb of Alchemy",
+        "Proceed to Buried Shrines"
+      ],
+      "tts": "Entered The Lost City. Clear the league mechanic for an Orb of Alchemy."
+    },
+    "Buried Shrines": {
+      "act": 2,
+      "hud_notes": [
+        "Boss: Azarian, the Forsaken Son (Story)",
+        "League Mechanic: Lesser Jeweller's Orb"
+      ],
+      "tts": "Entered Buried Shrines. Defeat Azarian and claim the Lesser Jeweller's Orb from the league mechanic."
+    },
+    "Mastodon Badlands": {
+      "act": 2,
+      "hud_notes": [
+        "League Mechanic: Regal Orb",
+        "Head to The Bone Pits"
+      ],
+      "tts": "Entered Mastodon Badlands. Grab the Regal Orb from the league mechanic."
+    },
+    "The Bone Pits": {
+      "act": 2,
+      "hud_notes": [
+        "Boss: Iktab & Ekbab (Story Horn Piece)",
+        "League Mechanic: Exalted Orb"
+      ],
+      "tts": "Entered The Bone Pits. Defeat Iktab and Ekbab and grab the Exalted Orb."
+    },
+    "Valley of the Titans": {
+      "act": 2,
+      "hud_notes": [
+        "Quest: Ancient Vows (+1 Charm Slot / 30% Charm Charges or Duration)",
+        "League Mechanic: Unique Item"
+      ],
+      "tts": "Entered Valley of the Titans. Complete Ancient Vows and clear the league mechanic for a guaranteed Unique."
+    },
+    "The Titan Grotto": {
+      "act": 2,
+      "hud_notes": [
+        "Boss: Zalmarath, the Colossus (Story)",
+        "League Mechanic: Chance Shard"
+      ],
+      "tts": "Entered The Titan Grotto. Defeat Zalmarath and grab the Chance Shard."
+    },
+    "Deshar": {
+      "act": 2,
+      "hud_notes": [
+        "Quest: Final Letter (+2 Passive & +2 Weapon Set Points)",
+        "League Mechanic: Lesser Rune"
+      ],
+      "tts": "Entered Deshar. Complete the Final Letter quest for passive points and grab the lesser rune."
+    },
+    "Path of Mourning": {
+      "act": 2,
+      "hud_notes": [
+        "League Mechanic: None (Skip mechanic, rush through)"
+      ],
+      "tts": "Entered Path of Mourning. No guaranteed mechanic reward here, rush to Spires of Deshar."
+    },
+    "The Spires of Deshar": {
+      "act": 2,
+      "hud_notes": [
+        "Boss: Tor Gul, the Defiler (Story)",
+        "Shrine: Sisters of Garukhan (+10% Lightning Resistance)",
+        "League Mechanic: Gemcutter's Prism"
+      ],
+      "tts": "Entered The Spires of Deshar. Defeat Tor Gul, activate the shrine for ten percent lightning resistance, and grab the Gemcutter's Prism."
+    },
+    "The Dreadnought": {
+      "act": 2,
+      "hud_notes": [
+        "League Mechanic: None (Skip mechanic, push to Vanguard)"
+      ],
+      "tts": "Entered The Dreadnought. No mechanic reward here, push forward."
+    },
+    "Dreadnought Vanguard": {
+      "act": 2,
+      "hud_notes": [
+        "Boss: Jamanra, the Abomination (Act 2 Final Boss)",
+        "League Mechanic: None"
+      ],
+      "tts": "Entered Dreadnought Vanguard. Defeat Jamanra the Abomination to finish Act Two."
+    },
+    "Sandswept Marsh": {
+      "act": 3,
+      "hud_notes": [
+        "League Mechanic: Uncut Support Gem (Level 3)",
+        "Find Ziggurat Encampment"
+      ],
+      "tts": "Entered Sandswept Marsh. Grab the level three uncut support gem from the league mechanic."
+    },
+    "Jungle Ruins": {
+      "act": 3,
+      "hud_notes": [
+        "Boss: Mighty Silverfist (+2 Passive & +2 Weapon Set Points)",
+        "League Mechanic: Orb of Alchemy"
+      ],
+      "tts": "Entered Jungle Ruins. Kill Mighty Silverfist for two passive points and grab the Orb of Alchemy."
+    },
+    "The Venom Crypts": {
+      "act": 3,
+      "hud_notes": [
+        "Quest: Venom Draught (Take 25% Increased Stun Threshold)",
+        "League Mechanic: Magic Ring"
+      ],
+      "tts": "Entered The Venom Crypts. Take the stun threshold draught and grab the magic ring from the league mechanic."
+    },
+    "Infested Barrens": {
+      "act": 3,
+      "hud_notes": [
+        "League Mechanic: Exalted Orb",
+        "Locate Chimeral Wetlands & Matlan Waterways"
+      ],
+      "tts": "Entered Infested Barrens. Clear the league mechanic for an Exalted Orb."
+    },
+    "The Azak Bog": {
+      "act": 3,
+      "hud_notes": [
+        "Boss: Ignagduk, the Bog Witch (+30 Spirit)",
+        "League Mechanic: Rune"
+      ],
+      "tts": "Entered The Azak Bog. Kill Ignagduk for thirty spirit and claim a rune from the mechanic."
+    },
+    "Chimeral Wetlands": {
+      "act": 3,
+      "hud_notes": [
+        "Boss: Xyclucian, the Chimera (Unlocks Temple of Chaos)",
+        "League Mechanic: Uncut Skill Gem (Level 9)"
+      ],
+      "tts": "Entered Chimeral Wetlands. Defeat Xyclucian for Trial of Chaos access and grab a level nine skill gem."
+    },
+    "The Temple of Chaos": {
+      "act": 3,
+      "hud_notes": [
+        "Boss: Trialmaster's Ultimatum Boss (Second Ascendancy)",
+        "+2 Ascendancy Points"
+      ],
+      "tts": "Complete The Temple of Chaos and acquire your next ascendancy points."
+    },
+    "Jiquani's Machinarium": {
+      "act": 3,
+      "hud_notes": [
+        "Boss: Blackjaw, the Remnant (+10% Fire Resistance)",
+        "League Mechanic: Artificer's Orb"
+      ],
+      "tts": "Entered Jiquani's Machinarium. Kill Blackjaw for ten percent fire resistance and grab the Artificer's Orb."
+    },
+    "Jiquani's Sanctum": {
+      "act": 3,
+      "hud_notes": [
+        "Boss: Zicoatl, Warden of the Core (Story)",
+        "League Mechanic: Exalted Orb"
+      ],
+      "tts": "Entered Jiquani's Sanctum. Defeat Zicoatl and claim the Exalted Orb from the league mechanic."
+    },
+    "The Matlan Waterways": {
+      "act": 3,
+      "hud_notes": [
+        "Quest: Drain the Waterways",
+        "League Mechanic: Uncut Spirit Gem (Level 10)"
+      ],
+      "tts": "Entered The Matlan Waterways. Drain the canal and grab a level ten uncut spirit gem."
+    },
+    "The Drowned City": {
+      "act": 3,
+      "hud_notes": [
+        "League Mechanic: Uncut Support Gem (Level 3)",
+        "Find entrance to Molten Vault & Apex of Filth"
+      ],
+      "tts": "Entered The Drowned City. Clear the league mechanic for a level three uncut support gem."
+    },
+    "The Molten Vault": {
+      "act": 3,
+      "hud_notes": [
+        "Boss: Mektul, the Forgemaster (Unlocks Reforging Bench)",
+        "League Mechanic: Unique Item"
+      ],
+      "tts": "Entered The Molten Vault. Defeat Mektul to unlock the Reforging Bench and get a guaranteed Unique."
+    },
+    "Apex of Filth": {
+      "act": 3,
+      "hud_notes": [
+        "Boss: The Queen of Filth (Story)",
+        "League Mechanic: Vaal Orb"
+      ],
+      "tts": "Entered Apex of Filth. Defeat The Queen of Filth and grab the Vaal Orb."
+    },
+    "The Temple of Kopec": {
+      "act": 3,
+      "hud_notes": [
+        "Boss: Ketzuli, High Priest of the Sun (Story)",
+        "League Mechanic: Uncut Spirit Gem (Level 11)"
+      ],
+      "tts": "Entered The Temple of Kopec. Defeat Ketzuli and grab a level eleven uncut spirit gem."
+    },
+    "Utzaal": {
+      "act": 3,
+      "hud_notes": [
+        "Boss: Viper Napuatzi (Story)",
+        "League Mechanic: Random Jewel (Chance for Time-Lost)"
+      ],
+      "tts": "Entered Utzaal. Defeat Viper Napuatzi and clear the league mechanic for a random jewel."
+    },
+    "Aggorat": {
+      "act": 3,
+      "hud_notes": [
+        "Quest: Blood Sacrifice (+2 Passive & +2 Weapon Set Points)",
+        "League Mechanic: Uncut Skill Gem (Level 11)"
+      ],
+      "tts": "Entered Aggorat. Complete Blood Sacrifice for two passive points and grab a level eleven skill gem."
+    },
+    "The Black Chambers": {
+      "act": 3,
+      "hud_notes": [
+        "Boss: Doryani, Royal Thaumaturge (Act 3 Final Boss)",
+        "League Mechanic: Vaal Orb",
+        "Prepare Endgame Transition"
+      ],
+      "tts": "Entered The Black Chambers. Defeat Doryani, grab the Vaal Orb, and finish Act Three."
+    },
+    "Kedge Bay": {
+      "act": 4,
+      "hud_notes": [
+        "League Mechanic: Exalted Orb",
+        "Explore Karui Archipelago"
+      ],
+      "tts": "Entered Kedge Bay. Clear the league mechanic for an Exalted Orb."
+    },
+    "Journey's End": {
+      "act": 4,
+      "hud_notes": [
+        "Boss: Captain Hartlin (Story)",
+        "League Mechanic: Orb of Alchemy"
+      ],
+      "tts": "Entered Journey's End. Defeat Captain Hartlin and grab the Orb of Alchemy."
+    },
+    "Isle of Kin": {
+      "act": 4,
+      "hud_notes": [
+        "Boss: The Blind Beast (+2 Passive & +2 Weapon Set Points)",
+        "League Mechanic: Gemcutter's Prism"
+      ],
+      "tts": "Entered Isle of Kin. Defeat The Blind Beast for passive points and grab the Gemcutter's Prism."
+    },
+    "Volcanic Warrens": {
+      "act": 4,
+      "hud_notes": [
+        "Boss: Krutog, Lord of Kin (Story)",
+        "League Mechanic: Uncut Support Gem (Level 4)"
+      ],
+      "tts": "Entered Volcanic Warrens. Defeat Krutog and grab a level four uncut support gem."
+    },
+    "Whakapanu Island": {
+      "act": 4,
+      "hud_notes": [
+        "Boss: Great White One (Quest Shark Fin)",
+        "League Mechanic: Artificer's Orb"
+      ],
+      "tts": "Entered Whakapanu Island. Defeat the Great White One and grab the Artificer's Orb."
+    },
+    "Singing Caverns": {
+      "act": 4,
+      "hud_notes": [
+        "Boss: Diamora, Song of Death (Story)",
+        "League Mechanic: Magic Charm"
+      ],
+      "tts": "Entered Singing Caverns. Defeat Diamora and grab the magic charm from the league mechanic."
+    },
+    "Abandoned Prison": {
+      "act": 4,
+      "hud_notes": [
+        "Quest: Goddess of Justice Shrine (30% Life OR Mana Recovery from Flasks)",
+        "League Mechanic: Exalted Orb"
+      ],
+      "tts": "Entered Abandoned Prison. Activate the Goddess of Justice shrine and grab the Exalted Orb."
+    },
+    "Solitary Confinement": {
+      "act": 4,
+      "hud_notes": [
+        "Boss: The Prisoner (Story)",
+        "League Mechanic: Rune"
+      ],
+      "tts": "Entered Solitary Confinement. Defeat The Prisoner and claim a rune from the league mechanic."
+    },
+    "Shrike Island": {
+      "act": 4,
+      "hud_notes": [
+        "Boss: Scourge of the Skies (Story)",
+        "League Mechanic: Uncut Support Gem (Level 4)"
+      ],
+      "tts": "Entered Shrike Island. Defeat Scourge of the Skies and grab a level four uncut support gem."
+    },
+    "Eye of Hinekora": {
+      "act": 4,
+      "hud_notes": [
+        "Quest: Silent Hall (+5% Maximum Mana)",
+        "League Mechanic: Chaos Orb"
+      ],
+      "tts": "Entered Eye of Hinekora. Complete the Silent Hall for five percent maximum mana and grab the Chaos Orb."
+    },
+    "Halls of the Dead": {
+      "act": 4,
+      "hud_notes": [
+        "Quest: Trial of the Ancestors (+5 Attribute or +5% Resistance Tattoo)",
+        "League Mechanic: None"
+      ],
+      "tts": "Entered Halls of the Dead. Complete the three trials for a permanent attribute or resistance tattoo."
+    },
+    "Arastas": {
+      "act": 4,
+      "hud_notes": [
+        "Boss: Torvian, Hand of the Saviour (Story)",
+        "League Mechanic: Uncut Skill Gem (Level 12)"
+      ],
+      "tts": "Entered Arastas. Defeat Torvian and grab a level twelve uncut skill gem."
+    },
+    "The Excavation": {
+      "act": 4,
+      "hud_notes": [
+        "Boss: Benedictus, First Herald of Utopia (Story)",
+        "League Mechanic: Rare Amulet"
+      ],
+      "tts": "Entered The Excavation. Defeat Benedictus and grab the rare amulet from the league mechanic."
+    },
+    "Ngakanu": {
+      "act": 4,
+      "hud_notes": [
+        "League Mechanic: Greater Jeweller's Orb (HIGH PRIORITY)",
+        "Push to Heart of the Tribe"
+      ],
+      "tts": "Entered Ngakanu. Do not skip the league mechanic for a guaranteed Greater Jeweller's Orb."
+    },
+    "Heart of the Tribe": {
+      "act": 4,
+      "hud_notes": [
+        "Boss: Tavakai, the Chieftain (Act 4 Final Boss)",
+        "League Mechanic: Uncut Spirit Gem (Level 12)"
+      ],
+      "tts": "Entered Heart of the Tribe. Grab the level twelve spirit gem and defeat Tavakai to finish Act Four."
+    },
+    "Scorched Farmlands": {
+      "act": 5,
+      "hud_notes": [
+        "Boss: Isolde & Heldra (Story)",
+        "League Mechanic: Uncut Support Gem (Level 4)"
+      ],
+      "tts": "Entered Scorched Farmlands. Defeat Isolde and Heldra and grab a level four uncut support gem."
+    },
+    "Stones of Serle": {
+      "act": 5,
+      "hud_notes": [
+        "Boss: Siora, Blade of the Mists (Story)",
+        "League Mechanic: Exalted Orb"
+      ],
+      "tts": "Entered Stones of Serle. Defeat Siora and claim the Exalted Orb."
+    },
+    "The Blackwood": {
+      "act": 5,
+      "hud_notes": [
+        "League Mechanic: Greater Orb of Transmutation"
+      ],
+      "tts": "Entered The Blackwood. Clear the league mechanic for a Greater Orb of Transmutation."
+    },
+    "Holten": {
+      "act": 5,
+      "hud_notes": [
+        "League Mechanic: Greater Rune"
+      ],
+      "tts": "Entered Holten. Clear the league mechanic for a Greater Rune."
+    },
+    "Wolvenhold": {
+      "act": 5,
+      "hud_notes": [
+        "Boss: Oswin, the Dread Warden (+2 Passive & +2 Weapon Set Points)",
+        "League Mechanic: Greater Orb of Augmentation"
+      ],
+      "tts": "Entered Wolvenhold. Defeat Oswin for two passive points and grab a Greater Orb of Augmentation."
+    },
+    "Holten Estate": {
+      "act": 5,
+      "hud_notes": [
+        "Boss: Thane Wulfric & Lady Elyswyth (Story)",
+        "League Mechanic: Artificer's Orb"
+      ],
+      "tts": "Entered Holten Estate. Defeat Thane Wulfric and Lady Elyswyth and grab the Artificer's Orb."
+    },
+    "The Khari Crossing": {
+      "act": 6,
+      "hud_notes": [
+        "Boss: Akthi & Anundr (+2 Passive & +2 Weapon Set Points)",
+        "League Mechanic: Gemcutter's Prism"
+      ],
+      "tts": "Entered The Khari Crossing. Kill Akthi and Anundr for two passive points and grab the Gemcutter's Prism."
+    },
+    "Pools of Khatal": {
+      "act": 6,
+      "hud_notes": [
+        "League Mechanic: Orb of Alchemy"
+      ],
+      "tts": "Entered Pools of Khatal. Grab the Orb of Alchemy from the league mechanic."
+    },
+    "Sel Khari Sanctuary": {
+      "act": 6,
+      "hud_notes": [
+        "Boss: Elzarah, the Cobra Lord (Story)",
+        "League Mechanic: Orb of Chance"
+      ],
+      "tts": "Entered Sel Khari Sanctuary. Defeat Elzarah and grab the Orb of Chance."
+    },
+    "The Galai Gates": {
+      "act": 6,
+      "hud_notes": [
+        "Boss: Vornas, the Corrupted (Story)",
+        "League Mechanic: Greater Orb of Augmentation"
+      ],
+      "tts": "Entered The Galai Gates. Defeat Vornas and grab a Greater Orb of Augmentation."
+    },
+    "Qimah": {
+      "act": 6,
+      "hud_notes": [
+        "Quest: Seven Pillars Shrine (Choose Permanent Buff)",
+        "League Mechanic: Exalted Orb"
+      ],
+      "tts": "Entered Qimah. Activate the Seven Pillars shrine for a permanent buff and grab the Exalted Orb."
+    },
+    "Qimah Reservoir": {
+      "act": 6,
+      "hud_notes": [
+        "Boss: Azmadi, the Faridun Prince (Story)",
+        "League Mechanic: Greater Orb of Transmutation"
+      ],
+      "tts": "Entered Qimah Reservoir. Defeat Azmadi and grab a Greater Orb of Transmutation."
+    },
+    "Ashen Forest": {
+      "act": 7,
+      "hud_notes": [
+        "League Mechanic: Rare Belt"
+      ],
+      "tts": "Entered Ashen Forest. Clear the league mechanic for a rare belt."
+    },
+    "Kriar Village": {
+      "act": 7,
+      "hud_notes": [
+        "Boss: Lythara, the Wayward Spear (+40 Spirit)",
+        "League Mechanic: Greater Rune"
+      ],
+      "tts": "Entered Kriar Village. Defeat Lythara for forty spirit and grab a Greater Rune."
+    },
+    "Glacial Tarn": {
+      "act": 7,
+      "hud_notes": [
+        "Boss: Rakkar, the Frozen Will (Story)",
+        "League Mechanic: Greater Orb of Augmentation"
+      ],
+      "tts": "Entered Glacial Tarn. Defeat Rakkar and grab a Greater Orb of Augmentation."
+    },
+    "Howling Caves": {
+      "act": 7,
+      "hud_notes": [
+        "Boss: The Abominable Yeti (+2 Passive & +2 Weapon Set Points)",
+        "League Mechanic: Chaos Orb"
+      ],
+      "tts": "Entered Howling Caves. Kill the Abominable Yeti for two passive points and grab the Chaos Orb."
+    },
+    "Kriar Peaks": {
+      "act": 7,
+      "hud_notes": [
+        "Quest: Elder Madox (Free Unique Item)",
+        "League Mechanic: Greater Orb of Transmutation"
+      ],
+      "tts": "Entered Kriar Peaks. Talk to Elder Madox for a free Unique and grab a Greater Orb of Transmutation."
+    },
+    "Etched Ravine": {
+      "act": 7,
+      "hud_notes": [
+        "Boss: Stormgore, the Guardian (Story)",
+        "League Mechanic: Exalted Orb"
+      ],
+      "tts": "Entered Etched Ravine. Defeat Stormgore and grab the Exalted Orb."
+    },
+    "The Cuachic Vault": {
+      "act": 7,
+      "hud_notes": [
+        "Boss: Zelina & Zolin (+2 Passive & +2 Weapon Set Points)",
+        "League Mechanic: Vaal Orb",
+        "Campaign Complete -> Enter Atlas Mapping"
+      ],
+      "tts": "Entered The Cuachic Vault. Defeat Zelina and Zolin for your final campaign passive points and grab the Vaal Orb."
+    }
+  },
+  "level_triggers": {
+    "1": {
+      "hud_notes": [
+        "Main Clear: Contagion",
+        "Main Clear: Essence Drain",
+        "Craft every Staff"
+      ],
+      "tts": "Level one setup. Use Contagion and Essence Drain."
+    },
+    "2": {
+      "hud_notes": [
+        "Unlock Volcano",
+        "Socket Controlled Destruction",
+        "Socket Concentrated Area"
+      ],
+      "tts": "Level two reached. Add Volcano."
+    },
+    "6": {
+      "hud_notes": [
+        "Add Raging Spirits",
+        "Continue ED + Contagion clear"
+      ],
+      "tts": "Level six reached. Add Raging Spirits."
+    },
+    "13": {
+      "hud_notes": [
+        "Unlock Frost Bomb",
+        "Unlock Orb of Storms",
+        "Generate Lightning Infusions"
+      ],
+      "tts": "Level thirteen reached. Add Frost Bomb and Orb of Storms."
+    },
+    "14": {
+      "hud_notes": [
+        "DROP Volcano",
+        "Equip Ember Fusillade",
+        "Boss DPS: 7 Fusillade stacks"
+      ],
+      "tts": "Level fourteen reached. Replace Volcano with Ember Fusillade."
+    },
+    "16": {
+      "hud_notes": [
+        "Weapon Craft Milestone",
+        "Use saved Regals/Exalts on +Spell Level Staff"
+      ],
+      "tts": "Level sixteen reached. Craft your level sixteen staff upgrade."
+    },
+    "20": {
+      "hud_notes": [
+        "Keep searching for +2 Staff",
+        "Upgrade Life and Mana Flasks"
+      ],
+      "tts": "Level twenty reached. Upgrade your gear and flasks."
+    },
+    "25": {
+      "hud_notes": [
+        "Spend Gold Gambling",
+        "Target +3 All Spell Staff"
+      ],
+      "tts": "Level twenty five reached. Gamble for a plus three spell staff."
+    },
+    "28": {
+      "hud_notes": [
+        "Weapon Craft Milestone",
+        "Use saved Alchs/Exalts on high tier Staff base"
+      ],
+      "tts": "Level twenty eight reached. Craft your level twenty eight staff upgrade."
+    },
+    "31": {
+      "hud_notes": [
+        "MAJOR POWER SPIKE",
+        "Acquire Frost Wall",
+        "Most bosses become trivial"
+      ],
+      "tts": "Level thirty one reached. Frost Wall is your major campaign power spike."
+    },
+    "40": {
+      "hud_notes": [
+        "Look for High ES Chest",
+        "Life + Resistances still priority"
+      ],
+      "tts": "Level forty reached. Upgrade defensive gear."
+    },
+    "50": {
+      "hud_notes": [
+        "Upgrade Life Flask",
+        "Upgrade Mana Flask",
+        "Vendor sells new tiers"
+      ],
+      "tts": "Level fifty reached. Upgrade your flasks."
+    },
+    "60": {
+      "hud_notes": [
+        "Final Campaign Flask Tier",
+        "Prepare Mapping Setup"
+      ],
+      "tts": "Level sixty reached. Prepare for endgame mapping."
+    }
+  }
+}
