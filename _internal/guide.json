@@ -1,0 +1,111 @@
+{
+  "build_name": "Raxx's 0.5.5 Grenade Gemling Legionnaire",
+  "vendor_regex": "\"!(uiv)\" \"cross|mov|ile s|[egdl] da.* to a\"",
+  "zone_triggers": {
+    "The Riverbank": {
+      "act": 1,
+      "hud_notes": [
+        "Equip Makeshift Crossbow",
+        "Transmute + Augment starting Crossbow for flat/phys damage"
+      ],
+      "tts": "Entered The Riverbank. Use a Transmutation and Augmentation orb on your starting Makeshift Crossbow for physical or flat damage."
+    },
+    "Clearfell": {
+      "act": 1,
+      "hud_notes": [
+        "Kill Beira of the Rotten Pack (+10% Cold Res)",
+        "Use Explosive Grenade + Flash Grenade to stun packs"
+      ],
+      "tts": "Entered Clearfell. Kill Beira for plus ten percent cold resistance, and use Explosive Grenade as your main damage."
+    },
+    "The Mud Burrow": {
+      "act": 1,
+      "hud_notes": [
+        "Clear Devourer boss for skill gem reward",
+        "Dodge roll through enemies to trigger Mirage Archer"
+      ],
+      "tts": "Entered The Mud Burrow. Defeat the Devourer, and remember to dodge roll through enemies to spawn Mirage Archer."
+    },
+    "The Red Vale": {
+      "act": 1,
+      "hud_notes": [
+        "Open ALL Refined Arms chests for Tense Crossbow (Lvl 4)",
+        "Transmute + Augment Tense Crossbow; save Alchemy/Regal orbs"
+      ],
+      "tts": "Entered The Red Vale. Open every Refined Arms chest to find a Tense Crossbow, then Transmute and Augment it for damage."
+    },
+    "The Grelwood": {
+      "act": 1,
+      "hud_notes": [
+        "Prioritize flat damage on Rings/Gloves & Movement Speed boots",
+        "Combo Gas Grenade + Explosive Grenade on tanky rares"
+      ],
+      "tts": "Entered The Grelwood. Look for flat damage on rings and gloves, and combo Gas Grenade with Explosive Grenade on rare enemies."
+    }
+  },
+  "level_triggers": {
+    "1": {
+      "hud_notes": [
+        "Makeshift Crossbow: Transmute + Augment for damage prefix",
+        "Main DPS: Explosive Grenade (Multishot I, Elemental Armament I)"
+      ],
+      "tts": "Level 1 setup. Craft your Makeshift Crossbow with Transmute and Augment, and socket Explosive Grenade with Multishot."
+    },
+    "4": {
+      "hud_notes": [
+        "Upgrade to Tense Crossbow (check Refined Arms chests in Red Vale)",
+        "Add Flash Grenade for stuns and Gas Grenade for boss combos"
+      ],
+      "tts": "Level 4 reached. Upgrade to a Tense Crossbow from The Red Vale and add Flash and Gas Grenades to your rotation."
+    },
+    "10": {
+      "hud_notes": [
+        "BIG SPIKE: Buy/find Sturdy Crossbow (use vendor regex)",
+        "Hit good damage prefix -> Regal + Exalt slam (or Alchemy orb)"
+      ],
+      "tts": "Level 10 spike. Check vendors for a Sturdy Crossbow, craft for high physical or flat damage, and Regal or Exalt slam good prefixes."
+    },
+    "16": {
+      "hud_notes": [
+        "Varnished Crossbow unlocked (Tier 7 damage affixes)",
+        "Only craft if Level 10 Sturdy Crossbow is falling behind"
+      ],
+      "tts": "Level 16 reached. Varnished Crossbow is available if your Level 10 Sturdy Crossbow is falling behind on damage."
+    },
+    "26": {
+      "hud_notes": [
+        "Alloy Crossbow base available",
+        "Save most currency for Level 33 Bombard Crossbow spike"
+      ],
+      "tts": "Level 26 reached. Alloy Crossbow is unlocked, but save most of your crafting currency for the Level 33 Bombard Crossbow."
+    },
+    "33": {
+      "hud_notes": [
+        "MAJOR SPIKE: Buy & craft every Bombard Crossbow",
+        "Use 2 Artificer's Orbs + socket Greater Storm Runes"
+      ],
+      "tts": "Level 33 major power spike. Buy and craft every Bombard Crossbow you find, add two sockets with Artificer Orbs, and insert Greater Storm Runes."
+    },
+    "38": {
+      "hud_notes": [
+        "Construct Crossbow unlocked (no grenade implicit)",
+        "Stick with crafted Bombard Crossbow unless you find a crazy rare"
+      ],
+      "tts": "Level 38 reached. Keep your crafted Bombard Crossbow unless you find an exceptional rare Construct Crossbow."
+    },
+    "45": {
+      "hud_notes": [
+        "Transition bases (Lvl 45-56): Blackfire, Robust, Painted, Dedalian",
+        "Don't overspend currency—save for Level 59 Cannonade"
+      ],
+      "tts": "Level 45 reached. Look for Blackfire or Robust Crossbows as temporary upgrades without overspending your currency."
+    },
+    "59": {
+      "hud_notes": [
+        "ENDGAME CAMPAIGN BASE: Cannonade Crossbow",
+        "Invest remaining currency & transition to Cluster Grenade"
+      ],
+      "tts": "Level 59 reached. Upgrade to a Cannonade Crossbow, invest your remaining currency, and transition to Cluster Grenade for early maps."
+    }
+  }
+}
