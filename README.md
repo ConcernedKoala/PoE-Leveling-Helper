@@ -25,7 +25,7 @@ A lightweight, always-on-top leveling overlay with voice callouts for Path of Ex
 
 ## Build your own json
 
-**Use this prompt with your preferred AI agent
+*Use this prompt with your preferred AI agent*
 
 Parse the Path of Exile 2 build guide below into a single valid JSON file matching my example schema.
 
