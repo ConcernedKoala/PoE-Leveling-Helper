@@ -23,6 +23,27 @@ A lightweight, always-on-top leveling overlay with voice callouts for Path of Ex
 4. Drag and resize the overlay window while unlocked, adjust the background transparency slider, and click **Load Guide** if switching builds.
 5. Press **`F11`** to lock the overlay into click-through HUD mode before playing.
 
+## Build your own json
+
+Use this prompt with your preferred AI agent
+
+###
+
+Parse the Path of Exile 2 build guide below into a single valid JSON file matching my example schema.
+
+Rules:
+- Output ONLY raw, valid JSON (no extra text or explanations).
+- Use the exact zone names from my example for `zone_triggers` and include campaign bosses, quest rewards, skill/gem swaps, and gear upgrades from the guide.
+- Keep `hud_notes` short (3–4 bullet lines per zone, max ~60 characters each).
+- Write `tts` in plain spoken English (spell out numbers and symbols like "plus two" or "ten percent").
+- Add all level milestones (gem unlocks, swaps, crafting breakpoints) to `level_triggers`.
+
+Guide URL or text:
+[PASTE GUIDE LINK OR TEXT HERE]
+
+Example JSON:
+[PASTE guide.json HERE]
+
 ---
 
 ## Running from Source (Optional)
