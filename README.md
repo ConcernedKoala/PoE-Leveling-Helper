@@ -1,6 +1,6 @@
 # PoE 2 Leveling Helper
 
-A lightweight, always-on-top PyQt6 desktop overlay and Text-to-Speech (TTS) companion for **Path of Exile 2**. It tails your `Client.txt` log file in real time to detect zone transitions and automatically displays build-specific HUD reminders, quest boss rewards, and league mechanic loot alongside spoken audio cues.
+A lightweight, always-on-top leveling overlay with voice callouts for Path of Exile 2. It automatically updates your on-screen build notes, boss rewards, and mechanic reminders every time you enter a new zone. Completely read-only and ToS-safe—it only reads your Client.txt log file and never touches or sends information to the game.
 
 ---
 
